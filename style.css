@@ -1,0 +1,81 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+.title{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: blueviolet;
+    position: sticky;
+    top: 0;
+    height: 25vh;
+    width: 100%;
+}
+#Home{
+    background-color: rgb(140, 82, 140);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    width: 100%;
+}
+#About{
+    background-color: rgb(84, 121, 52);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    height: 60vh;
+}
+#Courses{
+    background-color: rgb(47, 54, 116);
+    display: flex;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+    height: 80vh;
+}
+#Contact{
+    background-color: rgb(70, 199, 145);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    text-align: center;
+    align-items: center;
+}
+.footer{
+     background-color: rgb(159, 127, 241) ;
+     text-align: center;
+     width: 100%;
+     height:20vh
+}
+.timetable{
+    background-color: rgb(241, 225, 206);
+     width: 100%;
+    height: 60vh;
+    align-items: center;
+}
+.table{
+     text-align: center;
+    align-items: center;
+}
+
+.registration{
+     background-color:rgb(181, 152, 187);
+     width: 100%;
+    height: 60vh;
+}
+.content{
+     background-color: rgb(234, 209, 179);
+     width: 100%;
+     height:20vh
+}
